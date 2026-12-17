@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise !</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>🎁 Une surprise t'attend !</h1>
+        <p>Découvre ton cadeau mystère.</p>
+
+        <button id="start">Découvrir ma surprise</button>
+
+        <section id="cameraSection" hidden>
+            <h2>📸 Photo souvenir</h2>
+            <p>Autorise la caméra pour continuer.</p>
+
+            <video id="video" autoplay playsinline></video>
+
+            <button id="capture">Prendre une photo</button>
+
+            <canvas id="canvas" hidden></canvas>
+        </section>
+
+        <div id="result" hidden>
+            <h1>😂 TU T'ES FAIT PRANKER !</h1>
+            <p>Tu pensais vraiment gagner un cadeau ?</p>
+        </div>
+
+        <p id="status"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
